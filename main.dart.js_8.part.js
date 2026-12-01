@@ -71,7 +71,7 @@ r=new B.b4A()
 q=new A.F(Date.now(),0,!1)
 p=C.i.D(C.f.j(A.D(q)),4,"0")+"-"+C.i.D(C.f.j(A.J(q)),2,"0")+"-"+C.i.D(C.f.j(A.S(q)),2,"0")
 o=A.a([],x.t)
-for(q=x.N,n=x.z,m=J.G(t),l=0;l<6;++l){k=D.bOS[l]
+for(q=x.N,n=x.z,m=J.G(t),l=0;l<6;++l){k=D.bOR[l]
 j=k==="rl"?t:s
 i=r.$2(j,k+"_pct_top0")
 h=r.$2(j,k+"_pct_top1")
@@ -316,7 +316,7 @@ case 3:s=A.aD(x.N)
 for(r=d.e,q=r.length,p=0;p<r.length;r.length===q||(0,A.q)(r),++p){o=r[p]
 n=J.G(o)
 m=n.h(o,"num_loja")
-if(A.h(m==null?"":m).length!==0)s.F(0,A.h(n.h(o,"num_loja")))}if(s.a===0)throw A.t(D.b83)
+if(A.h(m==null?"":m).length!==0)s.F(0,A.h(n.h(o,"num_loja")))}if(s.a===0)throw A.t(D.b82)
 s=A.du(s,s.r,s.$ti.c),q=x.z,n=s.$ti.c
 case 5:if(!s.p()){w=6
 break}m=s.d
@@ -381,7 +381,7 @@ q.push(r)}return q},
 dIB(d,e){var w,v=e==null?null:e.dx
 if(v==null)return d
 w=v.$1(d)
-if(J.bh(w))throw A.t(D.b87)
+if(J.bh(w))throw A.t(D.b86)
 return w},
 dID(d,e){var w,v,u,t,s,r,q,p,o,n,m=$.dzf().kz(e)
 if(m==null)return d
@@ -414,7 +414,7 @@ w=10
 return A.c(r.rp(),$async$zO)
 case 10:q=c2
 w=11
-return A.c(A.dQ(D.aTo,null,e),$async$zO)
+return A.c(A.dQ(D.aTn,null,e),$async$zO)
 case 11:w=12
 return A.c(A.aW9(B.dZu(),q,null,d,a0),$async$zO)
 case 12:p=c2
@@ -513,7 +513,7 @@ d6h(d){return B.dVE(d)},
 dVE(d){var w=0,v=A.m(x.e),u,t=2,s=[],r,q,p,o,n,m,l,k,j
 var $async$d6h=A.i(function(e,f){if(e===1){s.push(f)
 w=t}for(;;)switch(w){case 0:m=E.duZ(d)
-if(m.gTz().a===0)throw A.t(D.b88)
+if(m.gTz().a===0)throw A.t(D.b87)
 r=A.a([],x.i)
 o=m.gTz(),o=new A.bC(o,o.r,o.e,A.w(o).i("bC<2>"))
 case 3:if(!o.p()){w=4
@@ -538,7 +538,7 @@ case 5:w=2
 break
 case 8:w=3
 break
-case 4:if(J.as(r)===0)throw A.t(D.b84)
+case 4:if(J.as(r)===0)throw A.t(D.b83)
 u=r
 w=1
 break
@@ -549,7 +549,7 @@ d6i(c4,c5){var w=0,v=A.m(x.m),u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4
 var $async$d6i=A.i(function(c6,c7){if(c6===1)return A.j(c7,v)
 for(;;)switch(w){case 0:c2=c5.d
 c3=c2+1
-if(c4.length<=c3)throw A.t(D.b85)
+if(c4.length<=c3)throw A.t(D.b84)
 if(c5.z!=null){t=c4[1]
 s=B.diX(B.N6(1<t.length?t[1]:null))
 t=c4[1]
@@ -652,7 +652,7 @@ case 5:if(p.a===0)c1=o
 else{c2=p.$ti.i("bb<2>")
 c2=A.I(new A.bb(p,c2),c2.i("B.E"))
 c2.$flags=1
-c1=c2}if(c1.length===0)throw A.t(D.b89)
+c1=c2}if(c1.length===0)throw A.t(D.b88)
 u=new B.xt(c5.a,c5.b,c5.c,a0,c1,s,r,q,k,j,i)
 w=1
 break
@@ -862,7 +862,7 @@ this.b=e},
 PC(d,e,f){return B.dId(d,e,f)},
 dId(d,e,f){var w=0,v=A.m(x.H),u,t=2,s=[],r,q,p,o,n,m,l,k,j
 var $async$PC=A.i(function(g,h){if(g===1){s.push(h)
-w=t}for(;;)switch(w){case 0:k=D.cdm.h(0,d)
+w=t}for(;;)switch(w){case 0:k=D.cdl.h(0,d)
 if(k==null){w=1
 break}w=3
 return A.c(A.yV(k),$async$PC)
@@ -913,7 +913,7 @@ w=3
 return A.c(q.aZ("sscc_gerar_acertos",A.U(["p_num_loja",d],x.N,t),t),$async$bzM)
 case 3:s=p.a(f)
 q=J.G(s)
-if(q.ga3(s)){u=D.cpO
+if(q.ga3(s)){u=D.cpN
 w=1
 break}r=x.P.a(q.gL(s))
 q=J.G(r)
@@ -1066,7 +1066,7 @@ u.a=null
 w=this.c
 w.toString
 return A.aE(v,v,!1,v,new B.ccQ(u,this,e),w,v,!0,x.N)},
-E(d){var w=this,v=null,u=A.y(d),t=u.ok,s=A.f("Importar v\xe1rios ficheiros",v,v,v,v,v,t.w,v,v,v),r=w.ay,q=w.ch,p=w.w,o=p?v:w.gb9Z(),n=p?C.kz:D.b3X,m=x.p
+E(d){var w=this,v=null,u=A.y(d),t=u.ok,s=A.f("Importar v\xe1rios ficheiros",v,v,v,v,v,t.w,v,v,v),r=w.ay,q=w.ch,p=w.w,o=p?v:w.gb9Z(),n=p?C.kz:D.b3W,m=x.p
 o=A.a([s,C.H,new B.a8p(r,q,w.gb2c(),v),C.H,A.h4(n,A.f(p?"A importar\u2026":"Escolher ficheiros ou pasta",v,v,v,v,v,v,v,v,v),o)],m)
 if(w.w&&w.x.length!==0){t=t.Q
 s=A.a([C.M,A.f(w.x,v,v,v,v,v,t,v,v,v)],m)
@@ -1084,7 +1084,7 @@ Y(){return new B.aFD()}}
 B.aFD.prototype={
 E(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=A.y(d),i=l.a,h=i.c,g=h==null,f=g?k:h.a,e=i.d
 i=f==null
-if(i)w=D.c4o
+if(i)w=D.c4n
 else{v=A.a([],x.n)
 for(u=0;u<28;++u){t=C.F6[u]
 if(f.au(0,t.a))v.push(t)}w=v}s=l.d?C.F6:w
@@ -1110,7 +1110,7 @@ else{n=v.rx
 v=o.a0(n==null?v.k3:n)}p.push(new A.A(C.ex,A.f("Ainda nada importado hoje.",k,k,k,k,k,v,k,k,k),k))}for(v=s.length,u=0;u<s.length;s.length===v||(0,A.q)(s),++u){t=s[u]
 o=i?k:f.h(0,t.a)
 p.push(l.bj7(j,t.b,o))}i=l.d
-v=A.aJ(i?C.on:D.b27,k,k,18)
+v=A.aJ(i?C.on:D.b26,k,k,18)
 p.push(new A.cL(C.b9,k,k,A.ha(v,A.f(i?"Mostrar s\xf3 os importados hoje":"Mostrar todos os formatos (28)",k,k,k,k,k,k,k,k,k),new B.bP0(l),k),k))
 C.e.u(g,p)}return A.aR(k,A.H(g,C.D,C.k,C.p,0,C.v),C.E,k,k,new A.b1(r,k,k,q,k,k,C.al),k,k,k,k,C.cF,k,k,k)},
 bj7(d,e,f){var w,v,u,t,s,r,q=null,p=f!=null&&J.cI(f),o=d.ax
@@ -1213,7 +1213,7 @@ for(t=J.Q(this.b.r),s=x.r;t.p();){r=t.gt(t)
 q=r.b
 u.push(new A.b7(q,A.f(q+" \u2014 "+r.a,p,p,p,p,p,p,p,p,p),C.ai,p,s))}t=x.p
 u=A.H(A.a([o,C.H,new A.T(p,44,new A.bV(v,p,u,new B.ccM(w,e),C.zJ,p,!0,p,x.B),p)],t),C.D,C.k,C.J,0,C.v)
-v=A.ay(!1,D.cIn,p,p,!0,p,p,new B.ccN(d),p,p)
+v=A.ay(!1,D.cIo,p,p,!0,p,p,new B.ccN(d),p,p)
 return A.aI(A.a([v,A.b3(C.pd,w.a==null?p:new B.ccO(w,d),p)],t),p,p,u,p,p,p,D.cDA)},
 $S:14}
 B.ccM.prototype={
@@ -1334,7 +1334,7 @@ B.daa.prototype={
 $1(d){var w
 this.a.remove()
 w=this.b
-if((w.a.a&30)===0)w.eR(0,D.c4p)},
+if((w.a.a&30)===0)w.eR(0,D.c4o)},
 $S:43};(function installTearOffs(){var w=a._instance_0u,v=a._instance_2u,u=a._static_1
 var t
 w(t=B.aay.prototype,"gb2c","Ge",0)
@@ -1353,27 +1353,27 @@ var y={c:'N\xe3o foi poss\xedvel identificar a loja deste ficheiro (rodap\xe9 "F
 var x=(function rtii(){var w=A.ar
 return{r:w("b7<d>"),x:w("am<~>"),C:w("aqQ"),I:w("x<b7<d>>"),n:w("x<hv>"),G:w("x<z<a4<d,@>>>"),t:w("x<a4<d,@>>"),i:w("x<xt>"),s:w("x<d>"),p:w("x<o>"),S:w("x<ka>"),D:w("x<tL>"),F:w("z<a4<d,@>>"),e:w("z<xt>"),E:w("z<ka>"),j:w("z<@>"),P:w("a4<d,@>"),K:w("af"),m:w("xt"),O:w("+aplicados,propostos(e,e)"),B:w("bV<d>"),N:w("d"),J:w("ew"),y:w("de<d>"),R:w("ce<z<ka>>"),a:w("FB<aV>"),g:w("bd<z<ka>>"),z:w("@"),X:w("af?"),T:w("d?"),H:w("~")}})();(function constants(){var w=a.makeConstList
 D.WE=new A.cc(3e6)
-D.aTo=new A.cc(8e4)
-D.b27=new A.ao(58244,"MaterialIcons",!0)
-D.b3X=new A.aX(C.Yu,null,null,null,null)
-D.b83=new E.pm("N\xe3o foi poss\xedvel identificar a loja deste ficheiro \u2014 exporta-o de novo.")
-D.b84=new E.pm("Formato n\xe3o reconhecido. Este ficheiro n\xe3o corresponde a nenhum formato conhecido. Verifica se \xe9 o ficheiro certo.")
-D.b85=new E.pm("O ficheiro n\xe3o tem linhas de dados.")
-D.b87=new E.pm("O ficheiro n\xe3o tem linhas reconhec\xedveis para este formato \u2014 exporta-o de novo.")
-D.b88=new E.pm("O ficheiro n\xe3o tem folhas de c\xe1lculo.")
-D.b89=new E.pm("N\xe3o foram encontradas linhas de dados v\xe1lidas.")
+D.aTn=new A.cc(8e4)
+D.b26=new A.ao(58244,"MaterialIcons",!0)
+D.b3W=new A.aX(C.Yu,null,null,null,null)
+D.b82=new E.pm("N\xe3o foi poss\xedvel identificar a loja deste ficheiro \u2014 exporta-o de novo.")
+D.b83=new E.pm("Formato n\xe3o reconhecido. Este ficheiro n\xe3o corresponde a nenhum formato conhecido. Verifica se \xe9 o ficheiro certo.")
+D.b84=new E.pm("O ficheiro n\xe3o tem linhas de dados.")
+D.b86=new E.pm("O ficheiro n\xe3o tem linhas reconhec\xedveis para este formato \u2014 exporta-o de novo.")
+D.b87=new E.pm("O ficheiro n\xe3o tem folhas de c\xe1lculo.")
+D.b88=new E.pm("N\xe3o foram encontradas linhas de dados v\xe1lidas.")
 D.a_e=new E.pm(y.c)
-D.bOS=w(["av","za","rl","pc","ext","eml"],x.s)
-D.c4o=w([],x.n)
-D.c4p=w([],x.S)
-D.chc={relex:0,opcom:1,reserva:2,promessa:3,valorizacoes:4,preparar:5,localizacao_oc:6,edificios:7}
-D.cdm=new A.an(D.chc,["vw_param_resumo","vw_opcom_resumo","vw_reserva_resumo","vw_promessa_resumo","vw_valorizacoes_resumo","vw_preparar_resumo","vw_localizacao_oc_resumo","vw_edificio_resumo"],A.ar("an<d,d>"))
-D.cpO=new A.acI(0,0)
+D.bOR=w(["av","za","rl","pc","ext","eml"],x.s)
+D.c4n=w([],x.n)
+D.c4o=w([],x.S)
+D.chb={relex:0,opcom:1,reserva:2,promessa:3,valorizacoes:4,preparar:5,localizacao_oc:6,edificios:7}
+D.cdl=new A.an(D.chb,["vw_param_resumo","vw_opcom_resumo","vw_reserva_resumo","vw_promessa_resumo","vw_valorizacoes_resumo","vw_preparar_resumo","vw_localizacao_oc_resumo","vw_edificio_resumo"],A.ar("an<d,d>"))
+D.cpN=new A.acI(0,0)
 D.cDA=new A.L("De que loja \xe9 este ficheiro?",null,null,null,null,null,null,null,null,null,null)
 D.cEd=new A.L("Importar v\xe1rios ficheiros",null,null,null,null,null,null,null,null,null,null)
 D.cEt=new A.L("Ficheiros individuais",null,null,null,null,null,null,null,null,null,null)
 D.cF4=new A.L("Pasta inteira",null,null,null,null,null,null,null,null,null,null)
-D.cIn=new A.L("Ignorar ficheiro",null,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var w=a.lazyFinal
+D.cIo=new A.L("Ignorar ficheiro",null,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"e3w","dzf",()=>A.c7("sem(\\d{1,2})",!1,!1,!1))
 w($,"e8D","dla",()=>A.c7("storeName2\\s+\xe9\\s+(.+?)\\s*\\((\\d+)\\)",!0,!1,!1))
 w($,"e8B","dl8",()=>A.c7("magasin\\s+\xe9\\s+(\\d+)\\s*-\\s*(.+)",!0,!1,!1))
@@ -1382,4 +1382,4 @@ w($,"e8A","dC3",()=>A.c7("Date\\s+\xe9\\s+em\\s+ou\\s+posterior\\s+a\\s+(\\d{2})
 w($,"e8E","dC4",()=>A.c7("\\s*-\\s*$",!0,!1,!1))
 w($,"e8z","dC2",()=>A.c7("\\((\\d+)\\)\\s*$",!0,!1,!1))
 w($,"e8y","dC1",()=>A.c7("^(\\d+)\\s*-",!0,!1,!1))})()};
-(a=>{a["t870l+6RQbfVV5v3OKxP1VwqmhE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["+RODnKbsm1R/7khsRxBIgr3THUE="]=a.current})($__dart_deferred_initializers__);

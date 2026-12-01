@@ -24,6 +24,8 @@
        - script-src: o próprio site, o CanvasKit (gstatic), o leitor de códigos
          (jsdelivr, usado pelo mobile_scanner) e WebAssembly.
        - connect-src: o Supabase (HTTP e WebSocket) e os mesmos CDNs.
+       - media.adeo.com e upload.wikimedia.org (img-src e connect-src): as fotos
+         dos artigos (o Flutter web descarrega a imagem antes de a desenhar).
        - style-src 'unsafe-inline': o Flutter e o <style> abaixo precisam.
        Ao mudar de CDN/serviço, atualizar aqui, senão a app fica em branco.
        Só se aplica fora de localhost (ver o script abaixo). -->
@@ -37,7 +39,7 @@
       if (h === 'localhost' || h === '127.0.0.1' || h === '[::1]') return;
       var m = document.createElement('meta');
       m.httpEquiv = 'Content-Security-Policy';
-      m.content = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co https://www.gstatic.com; font-src 'self' data: https://fonts.gstatic.com https://www.gstatic.com; connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://www.gstatic.com https://fonts.gstatic.com https://cdn.jsdelivr.net; media-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'";
+      m.content = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co https://www.gstatic.com https://media.adeo.com https://upload.wikimedia.org; font-src 'self' data: https://fonts.gstatic.com https://www.gstatic.com; connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://www.gstatic.com https://fonts.gstatic.com https://cdn.jsdelivr.net https://media.adeo.com https://upload.wikimedia.org; media-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'";
       document.head.appendChild(m);
     })();
   </script>
