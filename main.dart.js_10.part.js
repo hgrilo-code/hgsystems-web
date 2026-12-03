@@ -1,17 +1,17 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-dOe(d){return new B.EO(d,null)},
+dOi(d){return new B.EP(d,null)},
 M5:function M5(d,e){this.a=d
 this.b=e},
-Tk:function Tk(d,e){this.a=d
+Tl:function Tl(d,e){this.a=d
 this.b=e},
-Bz:function Bz(d,e,f,g,h){var _=this
+BA:function BA(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.d=f
 _.e=g
 _.f=h},
-EO:function EO(d,e){this.c=d
+EP:function EP(d,e){this.c=d
 this.a=e},
 af7:function af7(d,e,f,g){var _=this
 _.d=d
@@ -24,46 +24,46 @@ _.at=!0
 _.ax=null
 _.ay=g
 _.c=_.a=null},
-cYi:function cYi(d){this.a=d},
-cYj:function cYj(d,e){this.a=d
-this.b=e},
-cYk:function cYk(d,e){this.a=d
-this.b=e},
-cYq:function cYq(d,e){this.a=d
-this.b=e},
-cYr:function cYr(){},
-cYs:function cYs(d){this.a=d},
-cYt:function cYt(){},
-cYu:function cYu(d,e,f){this.a=d
-this.b=e
-this.c=f},
-cYv:function cYv(d,e){this.a=d
-this.b=e},
-cYl:function cYl(d){this.a=d},
 cYm:function cYm(d){this.a=d},
 cYn:function cYn(d,e){this.a=d
 this.b=e},
 cYo:function cYo(d,e){this.a=d
 this.b=e},
-cYp:function cYp(d,e,f){this.a=d
-this.b=e
-this.c=f},
-cYG:function cYG(d){this.a=d},
-cYz:function cYz(){},
-cYA:function cYA(){},
-cYB:function cYB(){},
-cYC:function cYC(){},
-cYD:function cYD(d){this.a=d},
-cYE:function cYE(d,e,f){this.a=d
-this.b=e
-this.c=f},
+cYu:function cYu(d,e){this.a=d
+this.b=e},
+cYv:function cYv(){},
+cYw:function cYw(d){this.a=d},
+cYx:function cYx(){},
 cYy:function cYy(d,e,f){this.a=d
 this.b=e
 this.c=f},
-cYw:function cYw(){},
-cYF:function cYF(d,e){this.a=d
+cYz:function cYz(d,e){this.a=d
 this.b=e},
-cYx:function cYx(d,e,f){this.a=d
+cYp:function cYp(d){this.a=d},
+cYq:function cYq(d){this.a=d},
+cYr:function cYr(d,e){this.a=d
+this.b=e},
+cYs:function cYs(d,e){this.a=d
+this.b=e},
+cYt:function cYt(d,e,f){this.a=d
+this.b=e
+this.c=f},
+cYK:function cYK(d){this.a=d},
+cYD:function cYD(){},
+cYE:function cYE(){},
+cYF:function cYF(){},
+cYG:function cYG(){},
+cYH:function cYH(d){this.a=d},
+cYI:function cYI(d,e,f){this.a=d
+this.b=e
+this.c=f},
+cYC:function cYC(d,e,f){this.a=d
+this.b=e
+this.c=f},
+cYA:function cYA(){},
+cYJ:function cYJ(d,e){this.a=d
+this.b=e},
+cYB:function cYB(d,e,f){this.a=d
 this.b=e
 this.c=f},
 aQP:function aQP(d,e,f,g,h){var _=this
@@ -82,13 +82,13 @@ _.f=g
 _.a=h},
 aHQ:function aHQ(d,e){this.c=d
 this.a=e},
-dJF(a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=null
-try{a1=F.dvk(a2)}catch(w){v=A.P(w)
+dJJ(a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=null
+try{a1=F.dvo(a2)}catch(w){v=A.P(w)
 if(v instanceof F.pn){x=v
-throw A.t(new B.Dy(x.a))}else throw w}if(a1.gTA().a===0)throw A.t(D.caF)
+throw A.t(new B.Dz(x.a))}else throw w}if(a1.gTA().a===0)throw A.t(D.caF)
 v=a1.gTA()
 u=a1.gTA()
-t=v.h(0,new A.b6(u,A.w(u).i("b6<1>")).gL(0)).gaLH(0)
+t=v.h(0,new A.b6(u,A.w(u).i("b6<1>")).gL(0)).gaLJ(0)
 if(t.length<2)throw A.t(D.caE)
 s=new B.bdV(C.e.gL(t))
 v=y.s
@@ -114,13 +114,13 @@ e=k.$2(g,o)
 d=k.$2(g,n)
 a0=k.$2(g,m)
 i.push(new A.aOS([d,k.$2(g,l),f,u,a0,e,v]))}return i},
-dv8(d){var x
+dvc(d){var x
 if(d==null)return null
 if(d instanceof A.di)return d.a.j(0)
 if(d instanceof A.kw)return""+d.a
 if(d instanceof A.kq){x=d.a
 return x===C.h.f5(x)?""+C.h.A(x):A.h(x)}return d.j(0)},
-Dy:function Dy(d){this.a=d},
+Dz:function Dz(d){this.a=d},
 bdV:function bdV(d){this.a=d},
 bdW:function bdW(){},
 bup(){var x=0,w=A.m(y.Z),v,u,t,s,r
@@ -133,7 +133,7 @@ x=3
 return A.c(u.e6(0,"nome",!0),$async$bup)
 case 3:s=r.aR(e,!0,y.P)
 t=A.a_(s).i("a6<1,fO>")
-s=A.I(new A.a6(s,A.dcW(),t),t.i("au.E"))
+s=A.I(new A.a6(s,A.dd_(),t),t.i("au.E"))
 v=s
 x=1
 break
@@ -166,7 +166,7 @@ t===$&&A.b()
 x=3
 return A.c(t.V("rh_colaboradores").cZ(0).Z("ldap",d).nY(),$async$bth)
 case 3:u=f
-v=u==null?null:A.dna(u)
+v=u==null?null:A.dne(u)
 x=1
 break
 case 1:return A.k(v,w)}})
@@ -180,23 +180,23 @@ F=c[8]
 E=c[13]
 B.M5.prototype={
 N(){return"_Fase."+this.b}}
-B.Tk.prototype={
+B.Tl.prototype={
 N(){return"_Acao."+this.b}}
-B.Bz.prototype={}
-B.EO.prototype={
+B.BA.prototype={}
+B.EP.prototype={
 Y(){return new B.af7(D.T7,D.Pg,C.x,A.aD(y.N))}}
 B.af7.prototype={
 a2(){this.ab()
-this.Gg()},
-Gg(){var x=0,w=A.m(y.H),v,u=2,t=[],s=this,r,q,p,o
-var $async$Gg=A.i(function(d,e){if(d===1){t.push(e)
-x=u}for(;;)switch(x){case 0:s.n(new B.cYi(s))
+this.Gh()},
+Gh(){var x=0,w=A.m(y.H),v,u=2,t=[],s=this,r,q,p,o
+var $async$Gh=A.i(function(d,e){if(d===1){t.push(e)
+x=u}for(;;)switch(x){case 0:s.n(new B.cYm(s))
 u=4
 x=7
-return A.c(B.buo(),$async$Gg)
+return A.c(B.buo(),$async$Gh)
 case 7:r=e
 if(s.c==null){x=1
-break}s.n(new B.cYj(s,r))
+break}s.n(new B.cYn(s,r))
 u=2
 x=6
 break
@@ -204,19 +204,19 @@ case 4:u=3
 o=t.pop()
 q=A.P(o)
 if(s.c==null){x=1
-break}s.n(new B.cYk(s,q))
+break}s.n(new B.cYo(s,q))
 x=6
 break
 case 3:x=2
 break
 case 6:case 1:return A.k(v,w)
 case 2:return A.j(t.at(-1),w)}})
-return A.l($async$Gg,w)},
-Zf(d){var x,w,v,u=C.i.S(d).toLowerCase()
+return A.l($async$Gh,w)},
+Zg(d){var x,w,v,u=C.i.S(d).toLowerCase()
 for(x=0;x<24;++x){w="\xe1\xe0\xe2\xe3\xe4\xe9\xe8\xea\xeb\xed\xec\xee\xef\xf3\xf2\xf4\xf5\xf6\xfa\xf9\xfb\xfc\xe7\xf1"[x]
 v="aaaaaeeeeiiiiooooouuuucn"[x]
 u=A.aT(u,w,v)}return u},
-aqT(d,e,f){var x,w,v,u
+aqV(d,e,f){var x,w,v,u
 if(e==null)return D.c4p
 x=A.a([],y.L)
 w=e.ax
@@ -243,32 +243,32 @@ return x},
 wg(){var x=0,w=A.m(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0
 var $async$wg=A.i(function(c1,c2){if(c1===1){t.push(c2)
 x=u}for(;;)switch(x){case 0:x=3
-return A.c(A.dyj(A.a([C.ir],y.D)),$async$wg)
+return A.c(A.dyn(A.a([C.ir],y.D)),$async$wg)
 case 3:b9=c2
 if(b9==null){x=1
-break}s.n(new B.cYq(s,b9))
+break}s.n(new B.cYu(s,b9))
 u=5
 x=8
 return A.c(b9.rq(),$async$wg)
 case 8:r=c2
-q=B.dJF(r)
+q=B.dJJ(r)
 x=9
 return A.c(A.tp(),$async$wg)
 case 9:p=c2
 b0=y.N
 o=A.v(b0,b0)
 for(b1=J.Q(p);b1.p();){n=b1.gt(b1)
-J.bk(o,s.Zf(n.a),n.b)}m=o
+J.bk(o,s.Zg(n.a),n.b)}m=o
 x=10
 return A.c(B.bup(),$async$wg)
 case 10:l=c2
 k=A.v(b0,y.Z)
 for(o=J.Q(l);o.p();){j=o.gt(o)
-i=s.Zf(j.c)+"|"+j.b
-J.aC(J.rq(k,i,new B.cYr()),j)}h=A.v(b0,y.B)
+i=s.Zg(j.c)+"|"+j.b
+J.aC(J.rq(k,i,new B.cYv()),j)}h=A.v(b0,y.B)
 for(o=J.Q(l);o.p();){g=o.gt(o)
 f=g.ax
-if(f!=null)J.rq(h,f,new B.cYs(g))}e=J.as(l)>=1000
+if(f!=null)J.rq(h,f,new B.cYw(g))}e=J.as(l)>=1000
 d=A.a([],y.f)
 a0=A.a([],y.s)
 a1=0
@@ -285,7 +285,7 @@ if(a2.a[3]==null){J.aC(a0,"LDAP "+a2.a[2]+" ("+A.h(a3)+'): sem "Local de Trabalh
 x=12
 break}b5=a2.a[3]
 b5.toString
-a4=J.p(m,s.Zf(b5))
+a4=J.p(m,s.Zg(b5))
 if(a4==null){J.aC(a0,"LDAP "+a2.a[2]+" ("+A.h(a3)+'): loja "'+A.h(a2.a[3])+'" n\xe3o reconhecida \u2014 linha ignorada.')
 x=12
 break}b6=J.p(h,a2.a[2])
@@ -302,24 +302,24 @@ case 20:b6=c2
 case 18:a5=b6
 if(a5==null&&a2.a[6]!=null){b5=a2.a[6]
 b5.toString
-b7=J.p(k,s.Zf(b5)+"|"+a4)
+b7=J.p(k,s.Zg(b5)+"|"+a4)
 a6=b7==null?C.fL:b7
 if(J.as(a6)===1){a7=J.ey(a6)
 a2.a[3].toString
-J.aC(d,new B.Bz(a2,a4,a7,D.axn,s.aqT(a2,a7,a4)))
+J.aC(d,new B.BA(a2,a4,a7,D.axn,s.aqV(a2,a7,a4)))
 x=12
-break}if(J.as(a6)>1){J.aC(a0,"LDAP "+a2.a[2]+" ("+A.h(a3)+"): h\xe1 "+J.as(a6)+" colaboradores com este nome em "+a4+" (LDAPs: "+J.e9(a6,new B.cYt(),b0).al(0,", ")+") \u2014 linha ignorada, n\xe3o \xe9 seguro adivinhar qual. Corrige \xe0 m\xe3o em RH \u2192 Colaboradores.")
+break}if(J.as(a6)>1){J.aC(a0,"LDAP "+a2.a[2]+" ("+A.h(a3)+"): h\xe1 "+J.as(a6)+" colaboradores com este nome em "+a4+" (LDAPs: "+J.e9(a6,new B.cYx(),b0).al(0,", ")+") \u2014 linha ignorada, n\xe3o \xe9 seguro adivinhar qual. Corrige \xe0 m\xe3o em RH \u2192 Colaboradores.")
 x=12
-break}}a8=s.aqT(a2,a5,a4)
+break}}a8=s.aqV(a2,a5,a4)
 a2.a[3].toString
 if(a5==null)b5=D.axk
 else b5=J.as(a8)===0?D.axm:D.axl
-J.aC(d,new B.Bz(a2,a4,a5,b5,a8))
+J.aC(d,new B.BA(a2,a4,a5,b5,a8))
 case 12:o.length===b1||(0,A.q)(o),++b3
 x=11
 break
 case 13:if(s.c==null){x=1
-break}s.n(new B.cYu(s,d,a0))
+break}s.n(new B.cYy(s,d,a0))
 u=2
 x=7
 break
@@ -327,7 +327,7 @@ case 5:u=4
 c0=t.pop()
 a9=A.P(c0)
 if(s.c==null){x=1
-break}s.n(new B.cYv(s,a9))
+break}s.n(new B.cYz(s,a9))
 x=7
 break
 case 4:x=2
@@ -335,11 +335,11 @@ break
 case 7:case 1:return A.k(v,w)
 case 2:return A.j(t.at(-1),w)}})
 return A.l($async$wg,w)},
-zv(){return this.b4n()},
-b4n(){var x=0,w=A.m(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3
+zv(){return this.b4q()},
+b4q(){var x=0,w=A.m(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0,d1,d2,d3
 var $async$zv=A.i(function(d4,d5){if(d4===1){t.push(d5)
 x=u}for(;;)switch(x){case 0:c9={}
-s.n(new B.cYl(s))
+s.n(new B.cYp(s))
 c9.a=c9.b=c9.c=0
 e=y.N
 d=A.I(s.w,e)
@@ -370,7 +370,7 @@ a7=o.a[5]
 a8=o.a[0]
 a9=o.a[4]
 x=20
-return A.c(A.drB(a8,!1,null,null,!1,o.a[1],!1,null,null,null,null,null,null,null,a6,a9,!1,a7,!1,a5,a4,!1,null,!1),$async$zv)
+return A.c(A.drF(a8,!1,null,null,!1,o.a[1],!1,null,null,null,null,null,null,null,a6,a9,!1,a7,!1,a5,a4,!1,null,!1),$async$zv)
 case 20:++c9.c
 x=15
 break
@@ -476,7 +476,7 @@ break
 case 10:x=4
 break
 case 13:if(s.c==null){x=1
-break}new B.cYm(s).$0()
+break}new B.cYq(s).$0()
 s.c.fB()
 case 8:a0.length===a1||(0,A.q)(a0),++a3
 x=7
@@ -505,18 +505,18 @@ d2=t.pop()
 m=A.P(d2)
 if(m instanceof A.e7){g=m
 if(s.c==null){x=1
-break}s.n(new B.cYn(s,g))
+break}s.n(new B.cYr(s,g))
 x=1
 break}else{f=m
 if(s.c==null){x=1
-break}s.n(new B.cYo(s,f))
+break}s.n(new B.cYs(s,f))
 x=1
 break}x=6
 break
 case 3:x=2
 break
 case 6:if(s.c==null){x=1
-break}s.n(new B.cYp(c9,s,r))
+break}s.n(new B.cYt(c9,s,r))
 u=31
 m=s.r.length
 j=$.S()
@@ -527,7 +527,7 @@ j=j.b.gd8().e.a
 j=j==null?null:j.r
 x=34
 return A.c(d.dd(0,A.U(["profile_id","listagem_colaboradores","tabela","rh_colaboradores","linhas",m,"importado_por",j==null?null:j.a],e,y.R)),$async$zv)
-case 34:s.Gg()
+case 34:s.Gh()
 u=2
 x=33
 break
@@ -540,16 +540,16 @@ break
 case 33:case 1:return A.k(v,w)
 case 2:return A.j(t.at(-1),w)}})
 return A.l($async$zv,w)},
-bz3(){this.n(new B.cYG(this))},
-E(d){var x=this,w=null,v=A.y(d),u=y.p,t=A.a([A.H(A.a([A.aJ(C.ux,v.ax.b,w,56),C.H,A.f("Sincronizar Colaboradores",w,w,w,w,w,v.ok.f,C.ar,w,w)],u),C.t,C.k,C.p,0,C.v),C.aG,new B.aQP(x.as,x.at,x.ax,x.gb2s(),w),C.aG],u),s=x.f
+bz8(){this.n(new B.cYK(this))},
+E(d){var x=this,w=null,v=A.y(d),u=y.p,t=A.a([A.H(A.a([A.aJ(C.ux,v.ax.b,w,56),C.I,A.f("Sincronizar Colaboradores",w,w,w,w,w,v.ok.f,C.ar,w,w)],u),C.t,C.k,C.p,0,C.v),C.aG,new B.aQP(x.as,x.at,x.ax,x.gb2v(),w),C.aG],u),s=x.f
 if(s!=null)C.e.u(t,A.a([new B.aHQ(s,w),C.aG],u))
-t.push(x.b5l(d))
-return A.bq(new A.dG(E.UG,A.ck(A.H(t,C.V,C.k,C.J,0,C.v),w,C.bP,w,w,C.ap),w),w,w)},
-b5l(d){var x,w,v,u,t,s=this,r=null
-switch(s.d.a){case 0:return A.h5(D.b57,D.cH2,s.gb9V())
+t.push(x.b5o(d))
+return A.bq(new A.dG(E.UG,A.ck(A.H(t,C.V,C.k,C.H,0,C.v),w,C.bP,w,w,C.ap),w),w,w)},
+b5o(d){var x,w,v,u,t,s=this,r=null
+switch(s.d.a){case 0:return A.h5(D.b57,D.cH3,s.gb9Y())
 case 1:x=s.e
 return new B.a8e('A ler "'+(x==null?"":x)+'"\u2026',r)
-case 2:return s.bte(d)
+case 2:return s.btj(d)
 case 3:return new B.a8e("A gravar\u2026 ("+s.Q+" / "+s.r.length+")",r)
 case 4:w=A.y(d)
 x=w.ax
@@ -561,17 +561,17 @@ u=s.w.length
 if(u!==0){t=x.CW
 x=t==null?x.y:t
 v.push(new B.r7(C.qz,"Avisos",""+u,x,r))}v.push(C.aG)
-v.push(A.h5(C.cP,D.cHV,s.gaAE()))
+v.push(A.h5(C.cP,D.cHW,s.gaAG()))
 return A.co(r,2,new A.A(C.bk,A.H(v,C.V,C.k,C.p,0,C.v),r),r,!0,r,r,r)}},
-bte(a3){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=A.y(a3),a1=e.r,a2=new A.ac(a1,new B.cYz(),A.a_(a1).i("ac<1>")).gv(0)
+btj(a3){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=A.y(a3),a1=e.r,a2=new A.ac(a1,new B.cYD(),A.a_(a1).i("ac<1>")).gv(0)
 a1=e.r
-x=new A.ac(a1,new B.cYA(),A.a_(a1).i("ac<1>")).gv(0)
+x=new A.ac(a1,new B.cYE(),A.a_(a1).i("ac<1>")).gv(0)
 a1=e.r
-w=new A.ac(a1,new B.cYB(),A.a_(a1).i("ac<1>")).gv(0)
+w=new A.ac(a1,new B.cYF(),A.a_(a1).i("ac<1>")).gv(0)
 a1=e.r
 v=A.a_(a1).i("ac<1>")
-u=A.I(new A.ac(a1,new B.cYC(),v),v.i("B.E"))
-t=new A.ac(u,new B.cYD(e),A.a_(u).i("ac<1>")).gv(0)
+u=A.I(new A.ac(a1,new B.cYG(),v),v.i("B.E"))
+t=new A.ac(u,new B.cYH(e),A.a_(u).i("ac<1>")).gv(0)
 s=a2+x+t
 a1=e.a.c
 r=A.a2(a1.e)===C.w||a1.Q.l(0,"dados_colaboradores_editar")
@@ -588,16 +588,16 @@ q.push(new B.r7(D.Yv,"Poss\xedveis duplicados (a rever)",""+a1,o,d))}a1=e.w.leng
 if(a1!==0){o=v.CW
 if(o==null)o=v.y
 q.push(new B.r7(C.qz,"Avisos",""+a1,o,d))}a1=s===0
-if(a1&&u.length===0)C.e.u(q,A.a([C.H,D.cEP],p))
+if(a1&&u.length===0)C.e.u(q,A.a([C.I,D.cEQ],p))
 if(a1&&u.length!==0){o=v.CW
-C.e.u(q,A.a([C.H,A.f("Nada marcado ainda para gravar \u2014 rev\xea a lista de poss\xedveis duplicados abaixo e marca os que reconheceres.",d,d,d,d,d,A.bs(d,d,o==null?v.y:o,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d)],p))}if(s>0&&!r)C.e.u(q,A.a([C.H,A.f('A tua conta s\xf3 tem "Ver" nesta funcionalidade \u2014 falta "Editar" para poderes gravar.',d,d,d,d,d,A.bs(d,d,v.fy,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d)],p))
+C.e.u(q,A.a([C.I,A.f("Nada marcado ainda para gravar \u2014 rev\xea a lista de poss\xedveis duplicados abaixo e marca os que reconheceres.",d,d,d,d,d,A.bs(d,d,o==null?v.y:o,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d)],p))}if(s>0&&!r)C.e.u(q,A.a([C.I,A.f('A tua conta s\xf3 tem "Ver" nesta funcionalidade \u2014 falta "Editar" para poderes gravar.',d,d,d,d,d,A.bs(d,d,v.fy,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d)],p))
 if(u.length!==0){o=a0.ok
 n=o.Q
 if(n==null)v=d
 else{m=v.rx
 v=n.a0(m==null?v.k3:m)}v=A.f("Poss\xedveis duplicados \u2014 mesmo nome j\xe1 guardado nesta loja com outro LDAP. Confirma um a um s\xf3 quando tiveres a certeza de que \xe9 a mesma pessoa; a ficha j\xe1 existente fica com o LDAP e os dados organizacionais do ficheiro, sem perder hor\xe1rio/equipa/empresa. O que n\xe3o marcares fica como est\xe1, por decidir noutra altura.",d,d,d,d,d,v,d,d,d)
 m=u.length
-v=A.a([C.H,v,C.M,new A.cL(C.eh,d,d,A.ax(!1,A.f(t===m?"Desmarcar todos":"Marcar todos ("+m+")",d,d,d,d,d,d,d,d,d),d,d,!0,d,d,new B.cYE(e,t,u),d,d),d)],p)
+v=A.a([C.I,v,C.M,new A.cL(C.eh,d,d,A.ax(!1,A.f(t===m?"Desmarcar todos":"Marcar todos ("+m+")",d,d,d,d,d,d,d,d,d),d,d,!0,d,d,new B.cYI(e,t,u),d,d),d)],p)
 for(m=u.length,o=o.z,l=e.ay,k=0;k<u.length;u.length===m||(0,A.q)(u),++k){j=u[k]
 i=j.a.a
 h=l.l(0,i[2])
@@ -606,18 +606,18 @@ g=A.f(g==null?i[2]:g,d,d,d,d,d,o,d,d,d)
 i=i[2]
 f=j.d.ax
 if(f==null)f="sem LDAP"
-v.push(A.eW(C.K,C.cS,!0,d,new B.cYF(e,j),d,A.f("LDAP no ficheiro: "+i+" \xb7 j\xe1 guardado como: "+f+" \xb7 "+j.b,d,d,d,d,d,n,d,d,d),g,!1,h))}C.e.u(q,v)}v=e.w.length
+v.push(A.eW(C.K,C.cS,!0,d,new B.cYJ(e,j),d,A.f("LDAP no ficheiro: "+i+" \xb7 j\xe1 guardado como: "+f+" \xb7 "+j.b,d,d,d,d,d,n,d,d,d),g,!1,h))}C.e.u(q,v)}v=e.w.length
 if(v!==0){o=a0.ok
 v=A.f("Ver avisos ("+v+")",d,d,d,d,d,o.z,d,d,d)
 n=A.a([],p)
 for(m=e.w,m=A.eH(m,0,A.fX(50,"count",y.S),A.a_(m).c),l=m.$ti,m=new A.bv(m,m.gv(0),l.i("bv<au.E>")),o=o.Q,l=l.i("au.E");m.p();){i=m.d
 n.push(new A.A(C.ew,A.f("\u2022 "+(i==null?l.a(i):i),d,d,d,d,d,o,d,d,d),d))}m=e.w.length
 if(m>50)n.push(A.f("\u2026 e mais "+(m-50)+".",d,d,d,d,d,o,d,d,d))
-C.e.u(q,A.a([C.H,A.CM(n,d,d,d,d,d,!1,d,d,d,d,C.K,v,d)],p))}q.push(C.aG)
-a1=a1||!r?d:e.gbz2()
+C.e.u(q,A.a([C.I,A.CM(n,d,d,d,d,d,!1,d,d,d,d,C.K,v,d)],p))}q.push(C.aG)
+a1=a1||!r?d:e.gbz7()
 q.push(A.h5(D.b4T,A.f("Gravar "+s+" colaboradores",d,d,d,d,d,d,d,d,d),a1))
 q.push(C.M)
-q.push(A.ax(!1,D.cIE,d,d,!0,d,d,e.gaAE(),d,d))
+q.push(A.ax(!1,D.cIF,d,d,!0,d,d,e.gaAG(),d,d))
 return A.co(d,2,new A.A(C.bk,A.H(q,C.V,C.k,C.p,0,C.v),d),d,!0,d,d,d)}}
 B.aQP.prototype={
 E(d){var x,w,v,u,t,s=this,r=null,q=A.y(d),p=q.ax,o=p.RG
@@ -663,81 +663,81 @@ w=s.k1
 v=w==null
 u=A.aJ(C.A,v?s.go:w,t,t)
 return A.aQ(t,A.N(A.a([u,C.a9,A.X(A.f(this.c,t,t,t,t,t,A.bs(t,t,v?s.go:w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t),t,t,t),1)],y.p),C.t,C.k,C.p,0,t,t),C.E,t,t,new A.b0(r,t,t,x,t,t,C.ak),t,t,t,t,C.cz,t,t,t)}}
-B.Dy.prototype={
+B.Dz.prototype={
 j(d){return this.a},
 $icJ:1}
-var z=a.updateTypes(["u(Bz)","am<~>()","~()","d(Bz)"])
-B.cYi.prototype={
+var z=a.updateTypes(["u(BA)","am<~>()","~()","d(BA)"])
+B.cYm.prototype={
 $0(){var x=this.a
 x.at=!0
 x.ax=null},
 $S:0}
-B.cYj.prototype={
+B.cYn.prototype={
 $0(){var x=this.a
 x.as=this.b
 x.at=!1},
 $S:0}
-B.cYk.prototype={
+B.cYo.prototype={
 $0(){var x=this.a
 x.ax=A.h(this.b)
 x.at=!1},
 $S:0}
-B.cYq.prototype={
+B.cYu.prototype={
 $0(){var x=this.a
-x.d=D.cPF
+x.d=D.cPG
 x.e=this.b.b
 x.f=null
 x.r=D.Pg
 x.w=C.x},
 $S:0}
-B.cYr.prototype={
+B.cYv.prototype={
 $0(){return A.a([],y.Q)},
 $S:428}
-B.cYs.prototype={
+B.cYw.prototype={
 $0(){return this.a},
 $S:1820}
-B.cYt.prototype={
+B.cYx.prototype={
 $1(d){var x=d.ax
 return x==null?"sem LDAP":x},
 $S:447}
-B.cYu.prototype={
+B.cYy.prototype={
 $0(){var x=this.a
 x.r=this.b
 x.w=this.c
 x.d=D.T8},
 $S:0}
-B.cYv.prototype={
+B.cYz.prototype={
 $0(){var x=this.a,w=this.b
-x.f=w instanceof B.Dy?w.a:"Erro ao ler o ficheiro: "+A.h(w)
+x.f=w instanceof B.Dz?w.a:"Erro ao ler o ficheiro: "+A.h(w)
 x.d=D.T7},
 $S:0}
-B.cYl.prototype={
+B.cYp.prototype={
 $0(){var x=this.a
-x.d=D.cPG
+x.d=D.cPH
 x.Q=0},
 $S:0}
-B.cYm.prototype={
+B.cYq.prototype={
 $0(){return this.a.Q++},
 $S:0}
-B.cYn.prototype={
+B.cYr.prototype={
 $0(){var x=this.a,w=this.b
 x.f=w.b==="42501"?'Sem permiss\xe3o para gravar colaboradores \u2014 confirma que a conta tem "RH \xb7 Colaboradores \u2192 Editar" atribu\xeddo, al\xe9m de "Colaboradores" em Dados.':"Erro ao gravar (linha "+(x.Q+1)+" de "+x.r.length+"): "+w.a
 x.d=D.T8},
 $S:0}
-B.cYo.prototype={
+B.cYs.prototype={
 $0(){var x=this.a
 x.f="Erro ao gravar (linha "+(x.Q+1)+" de "+x.r.length+"): "+A.h(this.b)
 x.d=D.T8},
 $S:0}
-B.cYp.prototype={
+B.cYt.prototype={
 $0(){var x=this.b,w=this.a
 x.x=w.c
 x.y=w.b
 x.z=w.a
 x.w=this.c
-x.d=D.cPH},
+x.d=D.cPI},
 $S:0}
-B.cYG.prototype={
+B.cYK.prototype={
 $0(){var x=this.a
 x.d=D.T7
 x.f=x.e=null
@@ -746,38 +746,38 @@ x.w=C.x
 x.Q=x.z=x.y=x.x=0
 x.ay.a7(0)},
 $S:0}
-B.cYz.prototype={
+B.cYD.prototype={
 $1(d){return d.e===D.axk},
 $S:z+0}
-B.cYA.prototype={
+B.cYE.prototype={
 $1(d){return d.e===D.axl},
 $S:z+0}
-B.cYB.prototype={
+B.cYF.prototype={
 $1(d){return d.e===D.axm},
 $S:z+0}
-B.cYC.prototype={
+B.cYG.prototype={
 $1(d){return d.e===D.axn},
 $S:z+0}
-B.cYD.prototype={
+B.cYH.prototype={
 $1(d){return this.a.ay.l(0,d.a.a[2])},
 $S:z+0}
-B.cYE.prototype={
+B.cYI.prototype={
 $0(){var x=this.a
-return x.n(new B.cYy(x,this.b,this.c))},
+return x.n(new B.cYC(x,this.b,this.c))},
 $S:0}
-B.cYy.prototype={
+B.cYC.prototype={
 $0(){var x=this.c,w=this.a.ay
 if(this.b===x.length)w.a7(0)
-else w.u(0,new A.a6(x,new B.cYw(),A.a_(x).i("a6<1,d>")))},
+else w.u(0,new A.a6(x,new B.cYA(),A.a_(x).i("a6<1,d>")))},
 $S:0}
-B.cYw.prototype={
+B.cYA.prototype={
 $1(d){return d.a.a[2]},
 $S:z+3}
-B.cYF.prototype={
+B.cYJ.prototype={
 $1(d){var x=this.a
-return x.n(new B.cYx(x,d,this.b))},
+return x.n(new B.cYB(x,d,this.b))},
 $S:11}
-B.cYx.prototype={
+B.cYB.prototype={
 $0(){var x=this.a.ay,w=this.c.a
 if(this.b===!0)x.F(0,w.a[2])
 else x.R(0,w.a[2])},
@@ -785,7 +785,7 @@ $S:0}
 B.bdV.prototype={
 $1(d){var x,w,v,u
 for(x=this.a,w=0;w<x.length;++w){v=x[w]
-v=B.dv8(v==null?null:v.b)
+v=B.dvc(v==null?null:v.b)
 u=v==null?null:C.i.S(v).toLowerCase()
 if(u!=null&&C.e.l(d,u))return w}return null},
 $S:1821}
@@ -793,46 +793,46 @@ B.bdW.prototype={
 $2(d,e){var x,w,v=null
 if(e==null||e>=d.length)return v
 x=d[e]
-x=B.dv8(x==null?v:x.b)
+x=B.dvc(x==null?v:x.b)
 w=x==null?v:C.i.S(x)
 return w==null||w.length===0?v:w},
 $S:1822};(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=B.af7.prototype,"gb2s","Gg",1)
-x(w,"gb9V","wg",1)
-x(w,"gbz2","zv",1)
-x(w,"gaAE","bz3",2)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
-x(A.FD,[B.M5,B.Tk])
-x(A.af,[B.Bz,B.Dy])
-w(B.EO,A.a9)
+x(w=B.af7.prototype,"gb2v","Gh",1)
+x(w,"gb9Y","wg",1)
+x(w,"gbz7","zv",1)
+x(w,"gaAG","bz8",2)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(A.FE,[B.M5,B.Tl])
+x(A.af,[B.BA,B.Dz])
+w(B.EP,A.a9)
 w(B.af7,A.ab)
-x(A.ww,[B.cYi,B.cYj,B.cYk,B.cYq,B.cYr,B.cYs,B.cYu,B.cYv,B.cYl,B.cYm,B.cYn,B.cYo,B.cYp,B.cYG,B.cYE,B.cYy,B.cYx])
-x(A.nl,[B.cYt,B.cYz,B.cYA,B.cYB,B.cYC,B.cYD,B.cYw,B.cYF,B.bdV])
+x(A.wx,[B.cYm,B.cYn,B.cYo,B.cYu,B.cYv,B.cYw,B.cYy,B.cYz,B.cYp,B.cYq,B.cYr,B.cYs,B.cYt,B.cYK,B.cYI,B.cYC,B.cYB])
+x(A.nl,[B.cYx,B.cYD,B.cYE,B.cYF,B.cYG,B.cYH,B.cYA,B.cYJ,B.bdV])
 x(A.aw,[B.aQP,B.a8e,B.r7,B.aHQ])
-w(B.bdW,A.wx)})()
-A.G9(b.typeUniverse,JSON.parse('{"EO":{"a9":[],"o":[]},"af7":{"ab":["EO"]},"aQP":{"aw":[],"o":[]},"a8e":{"aw":[],"o":[]},"r7":{"aw":[],"o":[]},"aHQ":{"aw":[],"o":[]},"Dy":{"cJ":[]}}'))
+w(B.bdW,A.wy)})()
+A.Ga(b.typeUniverse,JSON.parse('{"EP":{"a9":[],"o":[]},"af7":{"ab":["EP"]},"aQP":{"aw":[],"o":[]},"a8e":{"aw":[],"o":[]},"r7":{"aw":[],"o":[]},"aHQ":{"aw":[],"o":[]},"Dz":{"cJ":[]}}'))
 var y=(function rtii(){var x=A.ar
-return{B:x("fO"),Q:x("x<fO>"),L:x("x<+campo,de,para(d,d?,d?)>"),d:x("x<+campo,colaboradorId,numLoja,valorAnterior,valorNovo(d,e,d,d?,d?)>"),k:x("x<+centroCusto,hierarquia,ldap,localTrabalho,manager,missao,nome(d?,d?,d,d?,d?,d?,d?)>"),s:x("x<d>"),p:x("x<o>"),D:x("x<tL>"),f:x("x<Bz>"),Z:x("z<fO>"),P:x("a4<d,@>"),N:x("d"),S:x("e"),X:x("fO?"),O:x("F?"),R:x("af?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{B:x("fO"),Q:x("x<fO>"),L:x("x<+campo,de,para(d,d?,d?)>"),d:x("x<+campo,colaboradorId,numLoja,valorAnterior,valorNovo(d,e,d,d?,d?)>"),k:x("x<+centroCusto,hierarquia,ldap,localTrabalho,manager,missao,nome(d?,d?,d,d?,d?,d?,d?)>"),s:x("x<d>"),p:x("x<o>"),D:x("x<tL>"),f:x("x<BA>"),Z:x("z<fO>"),P:x("a4<d,@>"),N:x("d"),S:x("e"),X:x("fO?"),O:x("F?"),R:x("af?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.Yv=new A.ao(58504,"MaterialIcons",!1)
 D.b4T=new A.aW(C.YN,null,null,null,null)
 D.b1U=new A.ao(58020,"MaterialIcons",!1)
 D.b57=new A.aW(D.b1U,null,null,null,null)
 D.Pg=x([],y.f)
 D.c4p=x([],y.L)
-D.caE=new B.Dy("O ficheiro est\xe1 vazio.")
-D.caF=new B.Dy("O ficheiro n\xe3o tem nenhuma folha.")
-D.caG=new B.Dy('N\xe3o encontrei a coluna "LDAP" no cabe\xe7alho do ficheiro.')
-D.cEP=new A.L("Nada para gravar \u2014 ningu\xe9m no ficheiro tem altera\xe7\xf5es por aplicar (ver avisos, se houver).",null,null,null,null,null,null,null,null,null,null)
-D.cH2=new A.L("Escolher ficheiro Excel",null,null,null,null,null,null,null,null,null,null)
-D.cHV=new A.L("Carregar outro ficheiro",null,null,null,null,null,null,null,null,null,null)
-D.cIE=new A.L("Escolher outro ficheiro",null,null,null,null,null,null,null,null,null,null)
-D.axk=new B.Tk(0,"criar")
-D.axl=new B.Tk(1,"atualizar")
-D.axm=new B.Tk(2,"semAlteracoes")
-D.axn=new B.Tk(3,"duplicadoPossivel")
+D.caE=new B.Dz("O ficheiro est\xe1 vazio.")
+D.caF=new B.Dz("O ficheiro n\xe3o tem nenhuma folha.")
+D.caG=new B.Dz('N\xe3o encontrei a coluna "LDAP" no cabe\xe7alho do ficheiro.')
+D.cEQ=new A.L("Nada para gravar \u2014 ningu\xe9m no ficheiro tem altera\xe7\xf5es por aplicar (ver avisos, se houver).",null,null,null,null,null,null,null,null,null,null)
+D.cH3=new A.L("Escolher ficheiro Excel",null,null,null,null,null,null,null,null,null,null)
+D.cHW=new A.L("Carregar outro ficheiro",null,null,null,null,null,null,null,null,null,null)
+D.cIF=new A.L("Escolher outro ficheiro",null,null,null,null,null,null,null,null,null,null)
+D.axk=new B.Tl(0,"criar")
+D.axl=new B.Tl(1,"atualizar")
+D.axm=new B.Tl(2,"semAlteracoes")
+D.axn=new B.Tl(3,"duplicadoPossivel")
 D.T7=new B.M5(0,"idle")
-D.cPF=new B.M5(1,"aCarregar")
+D.cPG=new B.M5(1,"aCarregar")
 D.T8=new B.M5(2,"pronto")
-D.cPG=new B.M5(3,"aGravar")
-D.cPH=new B.M5(4,"concluido")})()};
-(a=>{a["Gbt4ot7Gg4WWAgcB4ObfCFHomTc="]=a.current})($__dart_deferred_initializers__);
+D.cPH=new B.M5(3,"aGravar")
+D.cPI=new B.M5(4,"concluido")})()};
+(a=>{a["StqzFg7GXNEtPm5KVBRNzbwqLls="]=a.current})($__dart_deferred_initializers__);
