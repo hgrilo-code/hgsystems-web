@@ -37,6 +37,21 @@
     (function () {
       var h = location.hostname;
       if (h === 'localhost' || h === '127.0.0.1' || h === '[::1]') return;
+      // A app não abre dentro de outra página (moldura invisível para roubar
+      // cliques). O GitHub Pages não deixa enviar o cabeçalho que o impediria:
+      // para-se o carregamento e fica só uma ligação para a abrir à parte.
+      if (window.self !== window.top) {
+        window.stop();
+        var corpo = document.createElement('body');
+        var ligacao = document.createElement('a');
+        ligacao.href = location.href;
+        ligacao.target = '_blank';
+        ligacao.rel = 'noopener';
+        ligacao.textContent = 'Abrir a aplicação';
+        corpo.appendChild(ligacao);
+        document.documentElement.replaceChildren(corpo);
+        return;
+      }
       var m = document.createElement('meta');
       m.httpEquiv = 'Content-Security-Policy';
       m.content = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co https://www.gstatic.com https://media.adeo.com https://upload.wikimedia.org; font-src 'self' data: https://fonts.gstatic.com https://www.gstatic.com; connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://www.gstatic.com https://fonts.gstatic.com https://cdn.jsdelivr.net https://media.adeo.com https://upload.wikimedia.org; media-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'";
