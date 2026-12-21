@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={b44:function b44(){},
-e_A(d,e,f,g){return new B.b46(d,e,f,A.a21(d*e,new B.b47(e,g),y.e))},
+e_D(d,e,f,g){return new B.b46(d,e,f,A.a20(d*e,new B.b47(e,g),y.e))},
 b46:function b46(d,e,f,g){var _=this
 _.a=d
 _.b=e
@@ -28,25 +28,25 @@ l=A
 k=A
 x=3
 return A.e(p.lk(0,"assets/fonts/Lato-Regular.ttf"),$async$b_U)
-case 3:k=new k.Cg(f,null)
+case 3:k=new k.Cf(f,null)
 j=A
 x=4
 return A.e(p.lk(0,"assets/fonts/Lato-Bold.ttf"),$async$b_U)
-case 4:o=m.dAa(l.dCm(k,new j.Cg(f,null)))
-n=new B.dtp()
+case 4:o=m.dAd(l.dCp(k,new j.Cf(f,null)))
+n=new B.dts()
 for(p=o.c,u=A.a2(d),t=u.c,u=u.i("k4<1>"),s=0;s<d.length;s+=8){r=new A.k4(d,s,null,u)
 r.wv(d,s,null,t)
 q=r.ka(0,8)
-r=new A.a4b(C.pt,C.RI,D.aXI,null,null,!1,null)
-r=new A.F5(r,new B.dto(q,n))
+r=new A.a4a(C.pt,C.RK,D.aXI,null,null,!1,null)
+r=new A.F5(r,new B.dtr(q,n))
 r.WQ(o,null)
 p.push(r)}v=o.kQ(0)
 x=1
 break
 case 1:return A.k(v,w)}})
 return A.l($async$b_U,w)},
-dtp:function dtp(){},
-dto:function dto(d,e){this.a=d
+dts:function dts(){},
+dtr:function dtr(d,e){this.a=d
 this.b=e},
 aIy:function aIy(d,e,f,g,h,i,j){var _=this
 _.b=d
@@ -57,7 +57,7 @@ _.f=h
 _.r=i
 _.w=j
 _.a=null},
-ana:function ana(d,e,f,g,h){var _=this
+an9:function an9(d,e,f,g,h){var _=this
 _.d=d
 _.f=e
 _.z=f
@@ -72,17 +72,17 @@ B.b44.prototype={
 j(d){return"Barcode QR-Code"}}
 B.b46.prototype={}
 B.b45.prototype={
-aOS(d,e,f,g,h,i){return new A.jc(this.bYn(d,!1,f,g,h,i),y.E)},
-bYn(d,e,f,g,h,i){var x=this
+aOS(d,e,f,g,h,i){return new A.jc(this.bYo(d,!1,f,g,h,i),y.E)},
+bYo(d,e,f,g,h,i){var x=this
 return function(){var w=d,v=e,u=f,t=g,s=h,r=i
 var q=0,p=1,o=[],n,m,l,k,j,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1
 return function $async$aOS(b2,b3,b4){if(b3===1){o.push(b4)
-q=p}for(;;)switch(q){case 0:b0=C.a57[x.b.a]
-b1=A.dMA(A.dMB(b0,A.a([new A.Lr(w)],y.q)),b0)
+q=p}for(;;)switch(q){case 0:b0=C.a56[x.b.a]
+b1=A.dMD(A.dME(b0,A.a([new A.Lr(w)],y.q)),b0)
 b1.e.push(new A.Lr(w))
 b1.d=null
 n=b1.c
-m=B.e_A(n,n,1,A.dMC(b1).gbXv())
+m=B.e_D(n,n,1,A.dMF(b1).gbXw())
 n=m.b
 l=n*m.c
 k=m.a
@@ -145,57 +145,57 @@ t=t.d
 p=u.b
 o=u.d
 n=w.e
-new A.iE(A.a([s+r,q+t-p-o,u.c,o],v)).hQ(w.d,n)
+new A.iD(A.a([s+r,q+t-p-o,u.c,o],v)).hQ(w.d,n)
 o=new A.cs(" re ")
 n.fj(o.gA(0))
 C.a_.hc(n.a,n.b,o)
 n.b=n.b+o.gA(0)}}w.N4(m.e)
-w.akm()}}
-B.ana.prototype={
+w.ako()}}
+B.an9.prototype={
 F(d){var x,w,v=this,u=y.A.a(d.c.h(0,A.ez(y.x)))
 u.toString
 x=v.Q
-w=u.a.bS4(new A.oG(C.Jy),new A.oG(C.TV),new A.oG(C.TW),new A.oG(C.TX),new A.oG(C.Jy),x*0.2,1).c6(null)
+w=u.a.bS5(new A.oG(C.Jy),new A.oG(C.TX),new A.oG(C.TY),new A.oG(C.TZ),new A.oG(C.Jy),x*0.2,1).c6(null)
 return new A.dW(v.z,x,new B.aIy(v.d,null,v.f,C.pr,!1,w,0))}}
 var z=a.updateTypes([])
 B.b47.prototype={
 $1(d){var x=this.a,w=C.h.a3(d,x)
 return this.b.$2(C.h.hw(d,x),w)},
 $S:85}
-B.dtp.prototype={
-$1(d){var x,w,v,u,t,s=null,r=new A.kJ(C.an1,0.7,C.fy)
-r=A.Zv(new A.A4(r,r,r,r),A.b50(6),s,C.hK)
+B.dts.prototype={
+$1(d){var x,w,v,u,t,s=null,r=new A.kJ(C.an0,0.7,C.fy)
+r=A.Zv(new A.A3(r,r,r,r),A.b50(6),s,C.hK)
 x=d.a
 w=x[1]
 v=x[3]
 u=y.u
-v=A.a([A.h_(v,5,A.mF(s,s,s,s,s,s,s,s,s,C.dz,s,s,v.length>36?11:14,s,C.ef,s,!0,s,s,s,s),s,s)],u)
+v=A.a([A.h_(v,5,A.mG(s,s,s,s,s,s,s,s,s,C.dz,s,s,v.length>36?11:14,s,C.ef,s,!0,s,s,s,s),s,s)],u)
 t=x[0]
-if(t.length!==0)v.push(A.h_(t,s,D.cHN,s,s))
+if(t.length!==0)v.push(A.h_(t,s,D.cHO,s,s))
 x=x[2]
-if(x.length!==0)v.push(A.h_(x,2,D.cGG,s,s))
+if(x.length!==0)v.push(A.h_(x,2,D.cGH,s,s))
 v.push(new A.dW(s,8,s))
-v.push(A.h_("Avariado? Aponta a c\xe2mara para pedir manuten\xe7\xe3o.",s,D.cGY,s,s))
-return A.mm(s,A.Tg(A.a([new B.ana("https://hgrilo-code.github.io/hgsystems-web/?equip="+w,new B.b4b(s,D.aKa),125,125,!1),new A.dW(10,s,s),A.as5(A.vk(v,C.ln,C.chp,C.eG))],u),C.fT,C.eE,C.eG),s,s,r,190,D.aX8,270)},
-$S:2054}
-B.dto.prototype={
+v.push(A.h_("Avariado? Aponta a c\xe2mara para pedir manuten\xe7\xe3o.",s,D.cGZ,s,s))
+return A.mm(s,A.Tg(A.a([new B.an9("https://hgrilo-code.github.io/hgsystems-web/?equip="+w,new B.b4b(s,D.aK9),125,125,!1),new A.dW(10,s,s),A.as5(A.vk(v,C.ln,C.chq,C.eG))],u),C.fT,C.eE,C.eG),s,s,r,190,D.aX8,270)},
+$S:2055}
+B.dtr.prototype={
 $1(d){var x,w,v,u,t=A.a([],y.u)
 for(x=this.a,w=x.$ti,x=new A.bt(x,x.gA(0),w.i("bt<ax.E>")),v=this.b,w=w.i("ax.E");x.n();){u=x.d
-t.push(v.$1(u==null?w.a(u):u))}return A.dCI(t,10,12)},
-$S:2055};(function inheritance(){var x=a.inheritMany,w=a.inherit
+t.push(v.$1(u==null?w.a(u):u))}return A.dCL(t,10,12)},
+$S:2056};(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(A.ai,[B.b44,B.b46,B.Pu])
-x(A.ts,[B.b47,B.dtp,B.dto])
+x(A.tt,[B.b47,B.dts,B.dtr])
 w(B.b45,B.b44)
 w(B.Z6,B.Pu)
-w(B.b4c,A.ac4)
+w(B.b4c,A.ac3)
 w(B.b4b,B.b45)
-w(B.aIy,A.e9)
-w(B.ana,A.TV)})()
-A.aXe(b.typeUniverse,JSON.parse('{"eq0":{"Pu":[]},"Z6":{"Pu":[]},"aIy":{"e9":[]},"ana":{"hd":[],"e9":[]}}'))
-var y={q:A.ay("C<dBR>"),u:A.ay("C<e9>"),s:A.ay("C<aX>"),x:A.ay("Ga"),o:A.ay("eN"),E:A.ay("jc<Pu>"),e:A.ay("u"),A:A.ay("Ga?")};(function constants(){D.aKa=new B.b4c(1,"medium")
-D.aX8=new A.n1(10,10,10,10)
-D.aXI=new A.n1(18,18,18,18)
-D.cGG=new A.lF(!0,null,null,null,null,null,C.dz,10,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cGY=new A.lF(!0,C.an_,null,null,null,null,C.dz,9,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cHN=new A.lF(!0,null,null,null,null,null,C.dz,11,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["FTmOrQd5b1DAUFFP+XzTshowQpE="]=a.current})($__dart_deferred_initializers__);
+w(B.aIy,A.ea)
+w(B.an9,A.TV)})()
+A.aXe(b.typeUniverse,JSON.parse('{"eq3":{"Pu":[]},"Z6":{"Pu":[]},"aIy":{"ea":[]},"an9":{"hd":[],"ea":[]}}'))
+var y={q:A.ay("C<dBU>"),u:A.ay("C<ea>"),s:A.ay("C<aX>"),x:A.ay("Ga"),o:A.ay("eN"),E:A.ay("jc<Pu>"),e:A.ay("u"),A:A.ay("Ga?")};(function constants(){D.aK9=new B.b4c(1,"medium")
+D.aX8=new A.n2(10,10,10,10)
+D.aXI=new A.n2(18,18,18,18)
+D.cGH=new A.lF(!0,null,null,null,null,null,C.dz,10,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cGZ=new A.lF(!0,C.amZ,null,null,null,null,C.dz,9,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cHO=new A.lF(!0,null,null,null,null,null,C.dz,11,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["EVbTMHrJTYMNhRhtr0J/7tEnqF4="]=a.current})($__dart_deferred_initializers__);
