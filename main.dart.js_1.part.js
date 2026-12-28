@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={b52:function b52(){},
-e3e(d,e,f,g){return new B.b54(d,e,f,A.a2y(d*e,new B.b55(e,g),y.e))},
+e3g(d,e,f,g){return new B.b54(d,e,f,A.a2z(d*e,new B.b55(e,g),y.e))},
 b54:function b54(d,e,f,g){var _=this
 _.a=d
 _.b=e
@@ -10,7 +10,7 @@ b55:function b55(d,e){this.a=d
 this.b=e},
 b53:function b53(){},
 PP:function PP(){},
-ZC:function ZC(d,e,f,g,h){var _=this
+ZD:function ZD(d,e,f,g,h){var _=this
 _.e=d
 _.a=e
 _.b=f
@@ -32,21 +32,21 @@ case 3:k=new k.Cm(f,null)
 j=A
 x=4
 return A.e(p.ln(0,"assets/fonts/Lato-Bold.ttf"),$async$b0S)
-case 4:o=m.dDy(l.dFK(k,new j.Cm(f,null)))
-n=new B.dwx()
+case 4:o=m.dDB(l.dFM(k,new j.Cm(f,null)))
+n=new B.dwA()
 for(p=o.c,u=A.a1(d),t=u.c,u=u.i("k5<1>"),s=0;s<d.length;s+=8){r=new A.k5(d,s,null,u)
-r.wB(d,s,null,t)
+r.wC(d,s,null,t)
 q=r.kg(0,8)
-r=new A.a4H(C.pC,C.S0,D.aYk,null,null,!1,null)
-r=new A.Fg(r,new B.dww(q,n))
-r.X_(o,null)
+r=new A.a4I(C.pC,C.S0,D.aYl,null,null,!1,null)
+r=new A.Fg(r,new B.dwz(q,n))
+r.X1(o,null)
 p.push(r)}v=o.kV(0)
 x=1
 break
 case 1:return A.k(v,w)}})
 return A.l($async$b0S,w)},
-dwx:function dwx(){},
-dww:function dww(d,e){this.a=d
+dwA:function dwA(){},
+dwz:function dwz(d,e){this.a=d
 this.b=e},
 aJe:function aJe(d,e,f,g,h,i,j){var _=this
 _.b=d
@@ -72,17 +72,17 @@ B.b52.prototype={
 j(d){return"Barcode QR-Code"}}
 B.b54.prototype={}
 B.b53.prototype={
-aPk(d,e,f,g,h,i){return new A.ji(this.bZn(d,!1,f,g,h,i),y.E)},
-bZn(d,e,f,g,h,i){var x=this
+aPm(d,e,f,g,h,i){return new A.ji(this.bZq(d,!1,f,g,h,i),y.E)},
+bZq(d,e,f,g,h,i){var x=this
 return function(){var w=d,v=e,u=f,t=g,s=h,r=i
 var q=0,p=1,o=[],n,m,l,k,j,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1
-return function $async$aPk(b2,b3,b4){if(b3===1){o.push(b4)
+return function $async$aPm(b2,b3,b4){if(b3===1){o.push(b4)
 q=p}for(;;)switch(q){case 0:b0=C.a5v[x.b.a]
-b1=A.dQ0(A.dQ1(b0,A.a([new A.LG(w)],y.q)),b0)
-b1.e.push(new A.LG(w))
+b1=A.dQ4(A.dQ5(b0,A.a([new A.LH(w)],y.q)),b0)
+b1.e.push(new A.LH(w))
 b1.d=null
 n=b1.c
-m=B.e3e(n,n,1,A.dQ2(b1).gbYv())
+m=B.e3g(n,n,1,A.dQ6(b1).gbYy())
 n=m.b
 l=n*m.c
 k=m.a
@@ -99,14 +99,14 @@ if(a6==null)a6=a9
 q=a9!==a6?4:5
 break
 case 4:q=6
-return b2.b=new B.ZC(a6,a3+a5*a1,a4+a8*a2,(a7-a5)*a1,a2),1
+return b2.b=new B.ZD(a6,a3+a5*a1,a4+a8*a2,(a7-a5)*a1,a2),1
 case 6:a6=a9
 a5=a7
 case 5:++a7
 q=a7>=k?7:8
 break
 case 7:q=9
-return b2.b=new B.ZC(a6,a3+a5*a1,a4+a8*a2,(k-a5)*a1,a2),1
+return b2.b=new B.ZD(a6,a3+a5*a1,a4+a8*a2,(k-a5)*a1,a2),1
 case 9:++a8
 a5=0
 a6=null
@@ -118,7 +118,7 @@ case 1:return b2.c=o.at(-1),3}}}}}
 B.PP.prototype={
 j(d){var x=this
 return A.ad(x).j(0)+" "+A.n(x.a)+" "+A.n(x.b)+" "+A.n(x.c)+" "+A.n(x.d)}}
-B.ZC.prototype={
+B.ZD.prototype={
 j(d){var x=this,w=A.ad(x).j(0),v=x.e?"X":" "
 return w+" ["+v+"] "+A.n(x.a)+" "+A.n(x.b)+" "+A.n(x.c)+" "+A.n(x.d)}}
 B.b5a.prototype={
@@ -131,7 +131,7 @@ m.m4(d)
 x=m.a
 w=x.c
 x=x.d
-w=m.d.aPk(C.cp.bt(m.b),!1,m.r.w,x,m.w,w)
+w=m.d.aPm(C.cp.bt(m.b),!1,m.r.w,x,m.w,w)
 x=new A.hv(w.a(),w.$ti.i("hv<1>"))
 w=d.b
 v=y.s
@@ -149,53 +149,53 @@ new A.iF(A.a([s+r,q+t-p-o,u.c,o],v)).hT(w.d,n)
 o=new A.ct(" re ")
 n.fk(o.gA(0))
 C.a1.hf(n.a,n.b,o)
-n.b=n.b+o.gA(0)}}w.N8(m.e)
-w.akC()}}
+n.b=n.b+o.gA(0)}}w.Nb(m.e)
+w.akD()}}
 B.anN.prototype={
 E(d){var x,w,v=this,u=y.A.a(d.c.h(0,A.eE(y.x)))
 u.toString
 x=v.Q
-w=u.a.bT4(new A.oN(C.JM),new A.oN(C.U8),new A.oN(C.U9),new A.oN(C.Ua),new A.oN(C.JM),x*0.2,1).c8(null)
+w=u.a.bT7(new A.oO(C.JM),new A.oO(C.U8),new A.oO(C.U9),new A.oO(C.Ua),new A.oO(C.JM),x*0.2,1).c8(null)
 return new A.dZ(v.z,x,new B.aJe(v.d,null,v.f,C.pA,!1,w,0))}}
 var z=a.updateTypes([])
 B.b55.prototype={
 $1(d){var x=this.a,w=C.h.a4(d,x)
 return this.b.$2(C.h.hB(d,x),w)},
 $S:82}
-B.dwx.prototype={
-$1(d){var x,w,v,u,t,s=null,r=new A.kN(C.ans,0.7,C.fB)
-r=A.a_0(new A.Ae(r,r,r,r),A.b60(6),s,C.hS)
+B.dwA.prototype={
+$1(d){var x,w,v,u,t,s=null,r=new A.kN(C.ant,0.7,C.fB)
+r=A.a_1(new A.Ae(r,r,r,r),A.b60(6),s,C.hS)
 x=d.a
 w=x[1]
 v=x[3]
 u=y.u
 v=A.a([A.h1(v,5,A.mI(s,s,s,s,s,s,s,s,s,C.dE,s,s,v.length>36?11:14,s,C.ej,s,!0,s,s,s,s),s,s)],u)
 t=x[0]
-if(t.length!==0)v.push(A.h1(t,s,D.cJn,s,s))
+if(t.length!==0)v.push(A.h1(t,s,D.cJo,s,s))
 x=x[2]
-if(x.length!==0)v.push(A.h1(x,2,D.cIf,s,s))
+if(x.length!==0)v.push(A.h1(x,2,D.cIg,s,s))
 v.push(new A.dZ(s,8,s))
-v.push(A.h1("Avariado? Aponta a c\xe2mara para pedir manuten\xe7\xe3o.",s,D.cIx,s,s))
-return A.mp(s,A.TF(A.a([new B.anN("https://hgrilo-code.github.io/hgsystems-web/?equip="+w,new B.b59(s,D.aKB),125,125,!1),new A.dZ(10,s,s),A.a1_(A.tF(v,C.kr,C.ciu,C.ew))],u),C.fY,C.ev,C.ew),s,s,r,190,D.aXI,270)},
+v.push(A.h1("Avariado? Aponta a c\xe2mara para pedir manuten\xe7\xe3o.",s,D.cIy,s,s))
+return A.mp(s,A.TF(A.a([new B.anN("https://hgrilo-code.github.io/hgsystems-web/?equip="+w,new B.b59(s,D.aKC),125,125,!1),new A.dZ(10,s,s),A.a10(A.tF(v,C.kr,C.civ,C.ew))],u),C.fZ,C.ev,C.ew),s,s,r,190,D.aXJ,270)},
 $S:2096}
-B.dww.prototype={
+B.dwz.prototype={
 $1(d){var x,w,v,u,t=A.a([],y.u)
 for(x=this.a,w=x.$ti,x=new A.bu(x,x.gA(0),w.i("bu<aw.E>")),v=this.b,w=w.i("aw.E");x.n();){u=x.d
-t.push(v.$1(u==null?w.a(u):u))}return A.dG5(t,10,12)},
+t.push(v.$1(u==null?w.a(u):u))}return A.dG7(t,10,12)},
 $S:2097};(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(A.ai,[B.b52,B.b54,B.PP])
-x(A.tC,[B.b55,B.dwx,B.dww])
+x(A.tC,[B.b55,B.dwA,B.dwz])
 w(B.b53,B.b52)
-w(B.ZC,B.PP)
-w(B.b5a,A.acD)
+w(B.ZD,B.PP)
+w(B.b5a,A.acE)
 w(B.b59,B.b53)
 w(B.aJe,A.eb)
 w(B.anN,A.Uk)})()
-A.aYb(b.typeUniverse,JSON.parse('{"etR":{"PP":[]},"ZC":{"PP":[]},"aJe":{"eb":[]},"anN":{"hj":[],"eb":[]}}'))
-var y={q:A.ay("B<dFg>"),u:A.ay("B<eb>"),s:A.ay("B<aX>"),x:A.ay("Gl"),o:A.ay("eQ"),E:A.ay("ji<PP>"),e:A.ay("t"),A:A.ay("Gl?")};(function constants(){D.aKB=new B.b5a(1,"medium")
-D.aXI=new A.n4(10,10,10,10)
-D.aYk=new A.n4(18,18,18,18)
-D.cIf=new A.lI(!0,null,null,null,null,null,C.dE,10,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cIx=new A.lI(!0,C.anq,null,null,null,null,C.dE,9,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cJn=new A.lI(!0,null,null,null,null,null,C.dE,11,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["vPPNRYZykjkcKEGlpUoUXnhsiu0="]=a.current})($__dart_deferred_initializers__);
+A.aYb(b.typeUniverse,JSON.parse('{"etT":{"PP":[]},"ZD":{"PP":[]},"aJe":{"eb":[]},"anN":{"hk":[],"eb":[]}}'))
+var y={q:A.ay("B<dFi>"),u:A.ay("B<eb>"),s:A.ay("B<aX>"),x:A.ay("Gl"),o:A.ay("eQ"),E:A.ay("ji<PP>"),e:A.ay("t"),A:A.ay("Gl?")};(function constants(){D.aKC=new B.b5a(1,"medium")
+D.aXJ=new A.n4(10,10,10,10)
+D.aYl=new A.n4(18,18,18,18)
+D.cIg=new A.lI(!0,null,null,null,null,null,C.dE,10,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cIy=new A.lI(!0,C.anr,null,null,null,null,C.dE,9,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cJo=new A.lI(!0,null,null,null,null,null,C.dE,11,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["EbFF1X37C/jZSiPlt3gi6KylF68="]=a.current})($__dart_deferred_initializers__);
