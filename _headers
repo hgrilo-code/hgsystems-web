@@ -1,0 +1,31 @@
+# Cabeçalhos de segurança HTTP (formato Cloudflare Pages / Netlify).
+# ----------------------------------------------------------------------------
+# O GitHub Pages NÃO lê este ficheiro (não deixa definir cabeçalhos) — por isso a
+# app aplica a CSP por <meta> e trava o clickjacking por JS em web/index.html.
+# Se/quando o alojamento passar para o Cloudflare Pages (ou Netlify), estes
+# cabeçalhos passam a valer de verdade e tornam-se a defesa principal:
+#   - CSP com frame-ancestors (anti-clickjacking a sério, melhor que o truque JS)
+#   - HSTS (força HTTPS e impede downgrade)
+#   - nosniff, referrer e Permissions-Policy
+# O flutter build web copia tudo o que está em web/ para build/web/, por isso
+# este ficheiro vai no pacote sem mais nada a fazer.
+#
+# IMPORTANTE: a CSP abaixo tem de ficar IGUAL à de web/index.html. Ao mudar de
+# CDN/serviço, atualizar NOS DOIS SÍTIOS, senão a app fica em branco.
+# ----------------------------------------------------------------------------
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com https://cdn.jsdelivr.net https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co https://www.gstatic.com https://media.adeo.com https://upload.wikimedia.org; font-src 'self' data: https://fonts.gstatic.com https://www.gstatic.com; connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://www.gstatic.com https://fonts.gstatic.com https://cdn.jsdelivr.net https://media.adeo.com https://upload.wikimedia.org; frame-src 'self' https://challenges.cloudflare.com; media-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), payment=(), camera=(self)
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+
+# O ponto de entrada não deve ficar em cache: assim uma versão nova chega logo
+# aos browsers (os assets com hash no nome podem cachear à vontade).
+/index.html
+  Cache-Control: no-cache
+/flutter_bootstrap.js
+  Cache-Control: no-cache
